@@ -1,0 +1,182 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* Background for the whole app */
+body {
+  background: radial-gradient(circle at 20% 20%, #222 0%, #444 100%);
+}
+
+/* Main converter box */
+.currency-converter {
+  background: #f5f8ff;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.18);
+  width: 350px;
+  margin: 60px auto;
+  padding: 2.5rem 2rem 2rem 2rem;
+  position: relative;
+  border: 1px solid #e3e8f0;
+}
+
+/* Title styling */
+.currency-converter h1 {
+  color: #6a7cff;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+  text-align: center;
+  position: relative;
+}
+
+/* Divider line */
+.currency-converter hr {
+  border: none;
+  border-top: 1px solid #dbe2ef;
+  margin: 1.2rem 0;
+}
+
+/* Form section */
+.currency-div label {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.currency-div input[type="number"] {
+  padding: 0.5em 0.8em;
+  font-size: 1.1rem;
+  border: 1px solid #cfd8dc;
+  border-radius: 4px;
+  background: #fff;
+  margin-left: 0.5em;
+  margin-bottom: 1rem;
+  width: 140px;
+}
+
+/* Currency selector row */
+.currency-selector {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+}
+
+.currency-selector label {
+  font-size: 1rem;
+  color: #444;
+}
+
+.currency-selector select {
+  margin-left: 0.5em;
+  padding: 0.3em 0.6em;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #cfd8dc;
+  background: #fff;
+}
+
+/* Convert button */
+.currency-div button {
+  width: 100%;
+  padding: 0.7em 0;
+  font-size: 1.1rem;
+  background: #e3e8f0;
+  color: #888;
+  border: none;
+  border-radius: 6px;
+  margin-top: 0.8rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.currency-div button:enabled {
+  background: #6a7cff;
+  color: #fff;
+  font-weight: 600;
+}
+
+.currency-div button:disabled {
+  background: #e3e8f0;
+  color: #888;
+  cursor: not-allowed;
+}
+
+/* Result section */
+.result {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.result h3 {
+  color: #6a7cff;
+  margin-bottom: 0.5rem;
+}
+
+.result p {
+  font-size: 1.2rem;
+  color: #222;
+  font-weight: 500;
+}
+
+/* Error section */
+.error {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.error h3 {
+  color: #e00;
+  margin-bottom: 0.5rem;
+}
+
+.error p {
+  color: #e00;
+  font-size: 1rem;
+}
+
+.currency-div input[type="number"],
+.currency-selector select {
+  color: #222;
+}
