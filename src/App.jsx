@@ -102,6 +102,9 @@ const App = () => {
           </div>
         )}
       </section>
+      <footer className="footer">
+        <span>Designed by Suyash</span>
+      </footer>
     </>
   );
 };
